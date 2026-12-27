@@ -1,0 +1,177 @@
+{
+  "march": {
+    "start": 0,
+    "end": 24,
+    "fps": 24,
+    "speed": 1.45,
+    "loop": true
+  },
+  "aim": {
+    "start": 25,
+    "end": 43,
+    "fps": 24,
+    "speed": 0,
+    "loop": true
+  },
+  "fall": {
+    "start": 44,
+    "end": 62,
+    "fps": 24,
+    "speed": 0,
+    "loop": false
+  },
+  "run": {
+    "start": 63,
+    "end": 79,
+    "fps": 24,
+    "speed": 3.3,
+    "loop": true
+  },
+  "crouchedRun": {
+    "start": 80,
+    "end": 98,
+    "fps": 24,
+    "speed": 2.35,
+    "loop": true
+  },
+  "kneelLoad": {
+    "start": 99,
+    "end": 135,
+    "fps": 24,
+    "speed": 0,
+    "loop": true
+  },
+  "fire": {
+    "start": 136,
+    "end": 148,
+    "fps": 24,
+    "speed": 0,
+    "loop": false
+  },
+  "waveOn": {
+    "start": 149,
+    "end": 175,
+    "fps": 24,
+    "speed": 0,
+    "loop": true
+  },
+  "stagger": {
+    "start": 176,
+    "end": 194,
+    "fps": 24,
+    "speed": 0,
+    "loop": false
+  },
+  "thrownBack": {
+    "start": 195,
+    "end": 214,
+    "fps": 24,
+    "speed": 0,
+    "loop": false
+  },
+  "fallSide": {
+    "start": 215,
+    "end": 234,
+    "fps": 24,
+    "speed": 0,
+    "loop": false
+  },
+  "crawlBack": {
+    "start": 235,
+    "end": 261,
+    "fps": 24,
+    "speed": -0.55,
+    "loop": true
+  },
+  "fearRun": {
+    "start": 262,
+    "end": 278,
+    "fps": 24,
+    "speed": 3.7,
+    "loop": true
+  },
+  "deadFront": {
+    "start": 279,
+    "end": 281,
+    "fps": 24,
+    "speed": 0,
+    "loop": true
+  },
+  "deadSide": {
+    "start": 282,
+    "end": 284,
+    "fps": 24,
+    "speed": 0,
+    "loop": true
+  },
+  "deadBack": {
+    "start": 285,
+    "end": 287,
+    "fps": 24,
+    "speed": 0,
+    "loop": true
+  },
+  "shoulder": {
+    "start": 288,
+    "end": 312,
+    "fps": 24,
+    "speed": 0,
+    "loop": true
+  },
+  "shoulderMarch": {
+    "start": 313,
+    "end": 337,
+    "fps": 24,
+    "speed": 1.45,
+    "loop": true
+  },
+  "kneelAim": {
+    "start": 338,
+    "end": 356,
+    "fps": 24,
+    "speed": 0,
+    "loop": true
+  },
+  "ram": {
+    "start": 357,
+    "end": 381,
+    "fps": 24,
+    "speed": 0,
+    "loop": true
+  },
+  "crouch": {
+    "start": 382,
+    "end": 400,
+    "fps": 24,
+    "speed": 0,
+    "loop": true
+  },
+  "point": {
+    "start": 401,
+    "end": 425,
+    "fps": 24,
+    "speed": 0,
+    "loop": true
+  },
+  "carry": {
+    "start": 426,
+    "end": 458,
+    "fps": 24,
+    "speed": 0.6,
+    "loop": true
+  },
+  "slumped": {
+    "start": 459,
+    "end": 491,
+    "fps": 24,
+    "speed": 0.6,
+    "loop": true
+  },
+  "flag": {
+    "start": 492,
+    "end": 516,
+    "fps": 24,
+    "speed": 0,
+    "loop": true
+  }
+}
