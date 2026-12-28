@@ -1,4 +1,6 @@
 # Credits
+- Farmhouse, trench, field kit and all painted sheets (public/world/farm*, trench*, public/men/men-*, held-*, public/kit): made for this game by
+  the scripts in tools/ (farm.py, trench.py, kit/field.py, bake/*.py). No photographs, scans or downloaded textures went into them.
 - People: the body, head and hand meshes, shape targets and skin weights are from **MakeHuman**'s bundled assets,
   released under **CC0 1.0** (<https://github.com/makehumancommunity/makehuman>, see its LICENSE.ASSETS.md).
   Our build scripts (tools/men*.py, tools/gun_hands.py) read them as data; none of MakeHuman's program code is used or shipped.
@@ -23,3 +25,6 @@
 
 To rebuild: clone the repository above somewhere outside this one, then
 `MH=<clone>/makehuman/data blender -b -P tools/gun_hands.py` (after `gun_spencer.py` and `gun_colt.py`; likewise `men.py`).
+
+To rebuild the places: `blender -b --factory-startup -P tools/farm.py` (and `tools/trench.py`), then `python3 tools/bake/farm.py`
+(and `trench.py`, `men.py`, `held.py`; they need numpy, scipy and pillow). Walls and cuts are read from src/sector/cover.ts: run both again when it changes.
