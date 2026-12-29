@@ -25,6 +25,7 @@
   - Men's voices: **Male Grunt/Yelling sounds** by HaelDB, CC0 1.0 (<https://opengameart.org/content/male-gruntyelling-sounds>).
   - Boots, mud, blows, wood, stone, metal, beasts, thunder, all CC0 1.0: <https://opengameart.org/content/fantozzis-footsteps-grasssand-stone>, <https://opengameart.org/content/25-cc0-mud-sfx>, <https://opengameart.org/content/37-hitspunches>, <https://opengameart.org/content/100-cc0-sfx-2>, <https://opengameart.org/content/80-cc0-creature-sfx>, <https://opengameart.org/content/different-steps-on-wood-stone-leaves-gravel-and-mud>.
   - Orchestra: **VSCO 2 Community Edition** by Versilian Studios, CC0 1.0 (<https://github.com/sgossner/VSCO-2-CE>).
+- Flags (`public/flags`, `public/world/flags.bin`): painted and reckoned here by `tools/flags/art.js` and `tools/flags/cloth.mjs`; no picture of a surviving flag was copied. What they are drawn after: `docs/history/flags.md`.
 
 To rebuild: clone the repository above somewhere outside this one, then
 `MH=<clone>/makehuman/data blender -b -P tools/gun_hands.py` (after `gun_spencer.py` and `gun_colt.py`; likewise `men.py`). For the held things run `python3 tools/bake/held.py folds` before the hands and `python3 tools/bake/held.py 2048` after, all with one `BAKE` folder.
