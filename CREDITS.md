@@ -4,6 +4,9 @@
 - People: the body, head and hand meshes, shape targets and skin weights are from **MakeHuman**'s bundled assets,
   released under **CC0 1.0** (<https://github.com/makehumancommunity/makehuman>, see its LICENSE.ASSETS.md).
   Our build scripts (tools/men*.py, tools/gun_hands.py) read them as data; none of MakeHuman's program code is used or shipped.
+- Near faces (`public/men/*-gnm*`, high detail only): baked from **GNM Head 3.0** (Generative aNthropometric Model), Copyright 2026 Google LLC,
+  **Apache License 2.0**, <https://github.com/google/GNM>; changed: made-up faces drawn from the model, reshaped, fitted, reduced and painted here.
+  No real person's likeness. The licence ships beside them (`public/men/GNM-LICENSE.txt`). Hats, hair and beards are our own.
 - Guns (Spencer carbine model 1860 and Colt Navy model 1851, from their published measurements), clothes and kit: made for this game.
 - Crowd bodies and direction sheet: derivatives of the same CC0 MakeHuman body and original kit above; rank animation, paint and optional hat/beard geometry made here. No additional downloads.
 - How the men move (`public/men/motion.bin`, made by `tools/motion/bake.py`). Only movement was taken, no body, no texture:
@@ -24,7 +27,11 @@
   - Orchestra: **VSCO 2 Community Edition** by Versilian Studios, CC0 1.0 (<https://github.com/sgossner/VSCO-2-CE>).
 
 To rebuild: clone the repository above somewhere outside this one, then
-`MH=<clone>/makehuman/data blender -b -P tools/gun_hands.py` (after `gun_spencer.py` and `gun_colt.py`; likewise `men.py`).
+`MH=<clone>/makehuman/data blender -b -P tools/gun_hands.py` (after `gun_spencer.py` and `gun_colt.py`; likewise `men.py`). For the held things run `python3 tools/bake/held.py folds` before the hands and `python3 tools/bake/held.py 2048` after, all with one `BAKE` folder.
+
+To rebuild the near faces: fetch the two files named in `tools/gnm/fit.json` (it holds their exact revision and checksums) into one folder, then
+`GNM=<folder> uv run --with numpy --with scipy --with pillow python tools/gnm_head.py`. Do it again whenever `big`, `lean`, `old` or `haines` is rebuilt:
+a head made for another body is turned away and he keeps his plain face.
 
 To rebuild the places: `blender -b --factory-startup -P tools/farm.py` (and `tools/trench.py`), then `python3 tools/bake/farm.py`
 (and `trench.py`, `men.py`, `held.py`; they need numpy, scipy and pillow). Walls and cuts are read from src/sector/cover.ts: run both again when it changes.
