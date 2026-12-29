@@ -1,6 +1,8 @@
 # Credits
 - Farmhouse, trench, field kit and all painted sheets (public/world/farm*, trench*, public/men/men-*, held-*, public/kit): made for this game by
   the scripts in tools/ (farm.py, trench.py, kit/field.py, bake/*.py). No photographs, scans or downloaded textures went into them.
+- Menu type: **EB Garamond**, © 2017 The EB Garamond Project Authors, **SIL Open Font License 1.1** (<https://github.com/octaviopardo/EBGaramond12>); the Latin part, as served by Google Fonts. The licence ships beside it (`public/fonts/OFL.txt`).
+- The cover (`public/title`): our own wolf, crater and soldier, drawn by `tools/cover/` (wolf.py, ground.py, shoot.mjs, then pack.py) and inked as it plays.
 - People: the body, head and hand meshes, shape targets and skin weights are from **MakeHuman**'s bundled assets,
   released under **CC0 1.0** (<https://github.com/makehumancommunity/makehuman>, see its LICENSE.ASSETS.md).
   Our build scripts (tools/men*.py, tools/gun_hands.py) read them as data; none of MakeHuman's program code is used or shipped.
